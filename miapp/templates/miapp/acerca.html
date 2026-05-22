@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Acerca de - Mi Proyecto Django{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                <h2 class="card-title mb-4">Acerca de este proyecto</h2>
+                <p class="lead">
+                    Este es un proyecto educativo para aprender herencia de plantillas en Django.
+                </p>
+                <hr>
+                <h4>Equipo</h4>
+                <ul>
+                {% for integrante in integrantes %}
+                    <li>{{ integrante.nombre }} — {{ integrante.rol }}</li>
+                {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

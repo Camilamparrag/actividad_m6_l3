@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - Mi Proyecto Django{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="card shadow-sm">
+            <div class="card-body text-center p-5">
+                <h2 class="card-title mb-4">Bienvenido a Mi Proyecto Django</h2>
+                <p class="card-text lead">
+                    Este proyecto demuestra el uso de <strong>plantillas con herencia</strong> en Django 6.0,
+                    aplicando el principio <strong>DRY</strong> (<em>Don't Repeat Yourself</em>) y el patrón de
+                    diseño <strong>MTV</strong> (Model-Template-View).
+                </p>
+                <hr>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <h5>Plantilla Base</h5>
+                        <p class="small text-muted"><code>base.html</code> con header, navbar y footer reutilizables.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Herencia</h5>
+                        <p class="small text-muted">Las páginas extienden <code>base.html</code> mediante <code>{% verbatim %}{% extends %}{% endverbatim %}</code>.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Formulario</h5>
+                        <p class="small text-muted">Formulario con validación del lado del servidor usando Django Forms.</p>
+                    </div>
+                </div>
+                <a href="{% url 'formulario' %}" class="btn btn-primary btn-lg mt-3">Ir al Formulario</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

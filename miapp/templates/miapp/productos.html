@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Productos- Mi Proyecto Django{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                <h2 class="card-title mb-4">Nuestros Productos</h2>
+                <p class="lead">
+                    Estos son los productos educativo para aprender herencia de plantillas en Django.
+                </p>
+                <hr>
+                <h4>Productos</h4>
+                <ul>
+                {% for p in productos %}
+                    <li>{{ p.nombre }} — {{ p.categoria }}</li>
+                {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
